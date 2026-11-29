@@ -328,3 +328,10 @@ We welcome contributions in every major. If you know of an open opportunity spec
 ## Acknowledgements
 
 Inspired by [Summer2026-Internships](https://github.com/vanshb03/Summer2026-Internships) by Vansh and the CSCareers community.
+
+
+## 🖥 Cross Platform
+Behavior may differ on Linux / macOS / Windows.
+Platform-specific bugs can be reported.
+## 📄 License
+MIT
