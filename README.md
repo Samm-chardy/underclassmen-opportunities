@@ -335,3 +335,10 @@ Behavior may differ on Linux / macOS / Windows.
 Platform-specific bugs can be reported.
 ## 📄 License
 MIT
+
+
+## 🚧 Pre-release Notice
+This is v0.x, API will break without prior notice.
+Do not use in critical production.
+## 📄 License
+MIT
